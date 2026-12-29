@@ -1,0 +1,11 @@
+{
+  "brand": "charcho",
+  "size": "9:16",
+  "fps": 24,
+  "style": "filigree",
+  "scenes": [
+    { "duration": 4, "text": "ყველაფერი ერთი ქვით იწყება", "actors": [{ "draw": "gem", "y": 42, "size": 60, "loop": "float" }, { "draw": "sparkle", "x": 80, "y": 25, "size": 14, "enter": "pop", "at": 1.8, "loop": "pulse" }], "camera": { "to": { "zoom": 1.12, "y": 46 } } },
+    { "duration": 4, "style": "stitch", "transition": "wipe", "text": "მერე ხელი და მოთმინება", "actors": [{ "draw": "bag", "y": 42, "size": 70 }, { "draw": "needle", "x": 24, "y": 64, "size": 30, "enter": "left", "at": 1.4, "loop": "sway" }] },
+    { "duration": 4, "style": "enamel", "transition": "iris", "text": "და ბოლოს შენია", "actors": [{ "draw": "ring", "y": 42, "size": 72 }, { "draw": "heart", "x": 82, "y": 22, "size": 18, "enter": "drop", "at": 1.8, "loop": "pulse" }] }
+  ]
+}
